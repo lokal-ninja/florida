@@ -2,5 +2,5 @@
 title: Westlake
 url: /westlake/
 latitude: 26.754
-longitude: -80.31
+longitude: -80.306
 ---
