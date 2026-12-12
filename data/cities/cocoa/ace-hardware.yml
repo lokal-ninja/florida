@@ -7,5 +7,5 @@ city: Cocoa
 street: North Cocoa Boulevard
 housenumber: "1330"
 phone: +1 321-636-0411
-opening_hours: Mo-Sa 07:30-17:00
-website: ""
+opening_hours: Mo-Sa 07:30-17:00; Su closed
+website: https://www.acehardware.com

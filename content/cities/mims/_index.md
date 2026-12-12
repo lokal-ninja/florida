@@ -1,6 +1,6 @@
 ---
 title: Mims
 url: /mims/
-latitude: 28.766
-longitude: -80.878
+latitude: 28.667
+longitude: -80.872
 ---

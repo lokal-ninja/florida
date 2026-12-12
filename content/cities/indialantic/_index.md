@@ -1,6 +1,6 @@
 ---
 title: Indialantic
 url: /indialantic/
-latitude: 28.09
-longitude: -80.575
+latitude: 28.091
+longitude: -80.567
 ---
