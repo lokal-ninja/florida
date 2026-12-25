@@ -1,6 +1,6 @@
 ---
 title: Cocoa
 url: /cocoa/
-latitude: 28.374
-longitude: -80.806
+latitude: 28.486
+longitude: -80.774
 ---

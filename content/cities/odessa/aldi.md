@@ -1,5 +1,5 @@
 ---
-title: "ALDI"
+title: "Aldi"
 url: /odessa/aldi/
 shop: supermarket
 ---

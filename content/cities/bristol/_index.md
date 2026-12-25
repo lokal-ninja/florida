@@ -1,6 +1,6 @@
 ---
 title: Bristol
 url: /bristol/
-latitude: 30.432
-longitude: -84.982
+latitude: 30.431
+longitude: -84.972
 ---

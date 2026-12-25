@@ -1,6 +1,6 @@
 ---
 title: Chiefland
 url: /chiefland/
-latitude: 29.491
-longitude: -82.864
+latitude: 29.478
+longitude: -82.86
 ---
